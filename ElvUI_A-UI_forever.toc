@@ -1,0 +1,60 @@
+## Interface: 16001
+## Title: |cff1784d1ElvUI|r |cff00ffd2A-UI|r (Forever)
+## Notes: Sammlung von Anpassungen für das ElvUI Interface in WoW-Forever.
+## Version: 1.8.0
+## RequiredDeps: ElvUI
+## Author: Ahrok
+## DefaultState: enabled
+## SavedVariables: ElvUI_AUIDB
+## X-ElvUI: 13.00
+## IconTexture: Interface\AddOns\ElvUI_A-UI\media\A-UI
+## AddonCompartmentFunc: AUI_AddonCompartmentClick
+## AddonCompartmentFuncOnEnter: AUI_AddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: AUI_AddonCompartmentLeave
+
+# Locales
+locales\enUS.lua
+locales\deDE.lua
+
+# Core
+Core.lua
+Features.lua
+
+# Forever Modules
+modules\forever\icons.lua
+modules\forever\tooltips.lua
+modules\forever\alts.lua
+modules\shared\profcd.lua
+modules\shared\cctimer.lua
+modules\forever\altgold.lua
+modules\forever\teleporter.lua
+modules\forever\map.lua
+modules\forever\stats.lua
+modules\forever\talentplanner.lua
+modules\forever\xpbuffs.lua
+
+# Shared Modules
+modules\shared\install.lua
+modules\shared\microbar.lua
+modules\shared\datatext.lua
+modules\shared\changelog.lua
+modules\shared\info.lua
+modules\shared\coloring.lua
+modules\shared\merchant.lua
+modules\shared\minimapbag.lua
+modules\shared\calendar.lua
+modules\shared\unitframes.lua
+modules\shared\cooldowns.lua
+modules\shared\resourcebar.lua
+modules\shared\autobar.lua
+modules\shared\buffs.lua
+modules\shared\bags.lua
+modules\shared\databars.lua
+modules\shared\buffcompartment.lua
+modules\shared\rankupdater.lua
+modules\shared\tags.lua
+modules\shared\taginspector.lua
+modules\shared\mapzoom.lua
+modules\shared\questtracker.lua
+modules\shared\optionsmerge.lua
+modules\shared\memcheck.lua

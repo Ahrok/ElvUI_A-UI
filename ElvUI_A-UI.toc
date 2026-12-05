@@ -1,34 +1,56 @@
-## Interface: 120001
+## Interface:  120000
 ## Title: |cff1784d1ElvUI|r |cff00ffd2A-UI|r
-## Notes: Sammlung von Anpassungen für das ElvUI Midnight Interface.
-## Version: 1.0.1
+## Notes: Sammlung von Anpassungen für das ElvUI Interface.
+## Version: 1.8.0
 ## RequiredDeps: ElvUI
 ## Author: Ahrok
 ## DefaultState: enabled
 ## SavedVariables: ElvUI_AUIDB
-## X-Interface: 120001
-## X-ElvUI: 15.10
-## AddonCompartmentFunc: ElvUI_AUI_CompartmentClick
-## IconTexture: Interface\AddOns\ElvUI_A-UI\media\A-UI.tga
+## X-ElvUI: 13.00
+## IconTexture: Interface\AddOns\ElvUI_A-UI\media\A-UI
+## AddonCompartmentFunc: AUI_AddonCompartmentClick
+## AddonCompartmentFuncOnEnter: AUI_AddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: AUI_AddonCompartmentLeave
 
-#Locales 
+# Locales
 locales\enUS.lua
 locales\deDE.lua
 
-#Core 
+# Core
 Core.lua
-Icons.lua
 Features.lua
 
-#modules
-modules\install.lua
-modules\microbar.lua
-modules\tooltips.lua
-modules\datatext.lua
-modules\changelog.lua
-modules\info.lua
-modules\map.lua
-modules\teleporter.lua
-modules\delves.lua
-modules\coloring.lua
-modules\alts.lua
+# Mainline (Retail) Modules
+modules\mainline\icons.lua
+modules\mainline\tooltips.lua
+modules\mainline\alts.lua
+modules\shared\profcd.lua
+modules\shared\cctimer.lua
+modules\mainline\altgold.lua
+modules\mainline\teleporter.lua
+modules\mainline\map.lua
+modules\mainline\stats.lua
+modules\mainline\delves.lua
+
+# Shared Modules
+modules\shared\install.lua
+modules\shared\microbar.lua
+modules\shared\datatext.lua
+modules\shared\changelog.lua
+modules\shared\info.lua
+modules\shared\coloring.lua
+modules\shared\merchant.lua
+modules\shared\minimapbag.lua
+modules\shared\calendar.lua
+modules\shared\unitframes.lua
+modules\shared\cooldowns.lua
+modules\shared\resourcebar.lua
+modules\shared\autobar.lua
+modules\shared\bags.lua
+modules\shared\databars.lua
+modules\shared\buffcompartment.lua
+modules\shared\tags.lua
+modules\shared\taginspector.lua
+modules\shared\mapzoom.lua
+modules\shared\optionsmerge.lua
+modules\shared\memcheck.lua
